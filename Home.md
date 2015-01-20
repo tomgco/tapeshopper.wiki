@@ -1,3 +1,3 @@
 Welcome to the tapeshopper wiki!
 
-![file://test](hello)
+[file://test](hello)
