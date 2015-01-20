@@ -1,3 +1,1 @@
-Welcome to the tapeshopper wiki!
-
-[file://test](hello)
+[Help](file://testme)Welcome to the tapeshopper wiki!
